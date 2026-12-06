@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CodeBreakers</string>
+    <string name="app_tagline">Hack the System</string>
+    <string name="welcome_message">Welcome to CodeBreakers!</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="profile">My Profile</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="play_game">Play Game</string>
+</resources>

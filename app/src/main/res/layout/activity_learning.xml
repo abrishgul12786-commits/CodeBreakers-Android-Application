@@ -1,0 +1,200 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080D1B"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="◈ CODEBREAKERS // TRAINING"
+            android:textColor="#00E5FF"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MISSION SELECT"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter the training network. Master Python to hack the system."
+            android:textColor="#AAB3C5"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- PLAYER STATUS PANEL -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#14243D"
+            android:padding="16dp"
+            android:layout_marginTop="22dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PLAYER TRAINING STATUS"
+                android:textColor="#00E5FF"
+                android:textStyle="bold"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LEVEL 01  //  ROOKIE HACKER"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <ProgressBar
+                android:id="@+id/learningProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="8dp"
+                android:progress="0"
+                android:max="100"
+                android:progressTint="#00E5FF"
+                android:progressBackgroundTint="#30435C"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/tvLearningXP"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TRAINING XP: 0"
+                android:textColor="#AAB3C5"
+                android:textSize="13sp"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- MISSION LIST -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AVAILABLE SECURITY ZONES"
+            android:textColor="#00E5FF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/lesson1"
+            android:layout_width="match_parent"
+            android:layout_height="105dp"
+            android:background="#14243D"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:text="▶ MISSION 01&#10;PYTHON INITIATION&#10;BREACH THE FIRST GATE • +100 XP"
+            android:textColor="#00E5FF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:id="@+id/lesson2"
+            android:layout_width="match_parent"
+            android:layout_height="105dp"
+            android:layout_marginTop="12dp"
+            android:background="#14243D"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:text="🔒 MISSION 02&#10;VARIABLE EXTRACTION&#10;LOCKED SECURITY ZONE"
+            android:textColor="#AAB3C5"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/lesson3"
+            android:layout_width="match_parent"
+            android:layout_height="105dp"
+            android:layout_marginTop="12dp"
+            android:background="#14243D"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:text="🔒 MISSION 03&#10;OPERATOR OVERRIDE&#10;LOCKED SECURITY ZONE"
+            android:textColor="#AAB3C5"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/lesson4"
+            android:layout_width="match_parent"
+            android:layout_height="105dp"
+            android:layout_marginTop="12dp"
+            android:background="#14243D"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:text="🔒 MISSION 04&#10;LOGIC FIREWALL&#10;LOCKED SECURITY ZONE"
+            android:textColor="#AAB3C5"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/lesson5"
+            android:layout_width="match_parent"
+            android:layout_height="105dp"
+            android:layout_marginTop="12dp"
+            android:background="#14243D"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:text="🔒 MISSION 05&#10;LOOP INFILTRATION&#10;LOCKED SECURITY ZONE"
+            android:textColor="#AAB3C5"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/lesson6"
+            android:layout_width="match_parent"
+            android:layout_height="105dp"
+            android:layout_marginTop="12dp"
+            android:background="#14243D"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:text="🔒 MISSION 06&#10;DATA RECOVERY&#10;LOCKED SECURITY ZONE"
+            android:textColor="#AAB3C5"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/lesson7"
+            android:layout_width="match_parent"
+            android:layout_height="105dp"
+            android:layout_marginTop="12dp"
+            android:background="#14243D"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:text="🔒 MISSION 07&#10;FUNCTION PROTOCOL&#10;LOCKED SECURITY ZONE"
+            android:textColor="#AAB3C5"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <!-- BACK BUTTON -->
+        <Button
+            android:id="@+id/btnLearningBack"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="15dp"
+            android:text="← RETURN TO DASHBOARD"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,118 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080D1B"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CODEBREAKERS"
+            android:textColor="#00E5FF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome, Hacker!"
+            android:textColor="#FFFFFF"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose your next mission."
+            android:textColor="#AAB3C5"
+            android:textSize="15sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="25dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="true">
+
+            <TextView
+                android:id="@+id/cardGame"
+                android:layout_width="145dp"
+                android:layout_height="145dp"
+                android:gravity="center"
+                android:background="#14243D"
+                android:clickable="true"
+                android:focusable="true"
+                android:text="🎮&#10;&#10;PLAY GAME&#10;&#10;Start your mission"
+                android:textColor="#00E5FF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:padding="10dp"/>
+
+            <TextView
+                android:id="@+id/cardProfile"
+                android:layout_width="145dp"
+                android:layout_height="145dp"
+                android:gravity="center"
+                android:background="#14243D"
+                android:clickable="true"
+                android:focusable="true"
+                android:text="👤&#10;&#10;MY PROFILE&#10;&#10;View your account"
+                android:textColor="#00E5FF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:padding="10dp"/>
+
+            <TextView
+                android:id="@+id/cardLearning"
+                android:layout_width="145dp"
+                android:layout_height="145dp"
+                android:gravity="center"
+                android:background="#14243D"
+                android:clickable="true"
+                android:focusable="true"
+                android:text="📚&#10;&#10;PYTHON LEARNING&#10;&#10;Learn the basics"
+                android:textColor="#00E5FF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:padding="10dp"/>
+
+            <TextView
+                android:id="@+id/cardAchievements"
+                android:layout_width="145dp"
+                android:layout_height="145dp"
+                android:gravity="center"
+                android:background="#14243D"
+                android:clickable="true"
+                android:focusable="true"
+                android:text="🏆&#10;&#10;ACHIEVEMENTS&#10;&#10;Track your progress"
+                android:textColor="#00E5FF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:padding="10dp"/>
+
+        </GridLayout>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="LOG OUT"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#B3263A"
+            android:layout_marginTop="30dp"/>
+
+    </LinearLayout>
+</ScrollView>

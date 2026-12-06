@@ -1,0 +1,68 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#080D1B">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MY PROFILE"
+        android:textColor="#00E5FF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="35dp"/>
+
+    <TextView
+        android:id="@+id/tvProfileIcon"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:gravity="center"
+        android:text="👤"
+        android:textSize="55sp"
+        android:background="#14243D"/>
+
+    <TextView
+        android:id="@+id/tvProfileName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="User Name"
+        android:textColor="#FFFFFF"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:id="@+id/tvProfileEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="user@email.com"
+        android:textColor="#00E5FF"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnProfileLogout"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="LOG OUT"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#B3263A"
+        android:layout_marginTop="45dp"/>
+
+    <Button
+        android:id="@+id/btnBackDashboard"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="BACK TO DASHBOARD"
+        android:textColor="#080D1B"
+        android:backgroundTint="#00E5FF"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>
