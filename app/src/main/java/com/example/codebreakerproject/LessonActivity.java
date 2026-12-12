@@ -128,7 +128,9 @@ public class LessonActivity extends AppCompatActivity {
             {"Hello", "greet", "Welcome", "Nothing"}
     };
 
-    private final int[] correctAnswers = {0, 0, 1, 0, 1, 1, 2};
+    private final int[] correctAnswers = {
+            0, 0, 1, 0, 1, 1, 2
+    };
 
     private final String[] hints = {
             "Hint: print() displays the text written inside quotation marks.",

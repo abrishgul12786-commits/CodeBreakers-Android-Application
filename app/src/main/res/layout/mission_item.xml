@@ -1,0 +1,84 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#14243D"
+    android:padding="16dp"
+    android:minHeight="105dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvMissionNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MISSION 01"
+            android:textColor="#00E5FF"
+            android:textStyle="bold"
+            android:textSize="12sp"/>
+
+        <TextView
+            android:id="@+id/tvMissionStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_gravity="end"
+            android:text="UNLOCKED"
+            android:textColor="#00E676"
+            android:textSize="11sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/tvMissionName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="PYTHON INITIATION"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+
+        <ImageButton
+            android:id="@+id/btnMissionMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_more"
+            android:contentDescription="Mission options"
+            android:tint="#00E5FF"/>
+    </LinearLayout>
+    <TextView
+        android:id="@+id/tvMissionDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Learn Python basics"
+        android:textColor="#AAB3C5"
+        android:textSize="13sp"
+        android:layout_marginTop="5dp"/>
+
+    <TextView
+        android:id="@+id/tvMissionXP"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+100 XP"
+        android:textColor="#00E5FF"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

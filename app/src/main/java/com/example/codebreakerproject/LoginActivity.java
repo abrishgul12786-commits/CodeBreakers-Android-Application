@@ -7,6 +7,7 @@ import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
+import android.widget.CheckBox;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -16,6 +17,7 @@ public class LoginActivity extends AppCompatActivity {
     EditText etEmail, etPassword;
     Button btnLogin;
     TextView tvForgot, tvRegister;
+    CheckBox cbRememberMe;
 
     SharedPreferences preferences;
 
@@ -29,10 +31,21 @@ public class LoginActivity extends AppCompatActivity {
         btnLogin = findViewById(R.id.btnLogin);
         tvForgot = findViewById(R.id.tvForgot);
         tvRegister = findViewById(R.id.tvRegister);
+        cbRememberMe = findViewById(R.id.cbRememberMe);
 
         preferences = getSharedPreferences(
                 "CodeBreakersAuth", MODE_PRIVATE
         );
+
+        // Load previously remembered email
+        String rememberedEmail = preferences.getString(
+                "rememberedEmail", ""
+        );
+
+        etEmail.setText(rememberedEmail);
+
+        // Restore checkbox state
+        cbRememberMe.setChecked(!rememberedEmail.isEmpty());
 
         btnLogin.setOnClickListener(v -> loginUser());
 
@@ -72,9 +85,17 @@ public class LoginActivity extends AppCompatActivity {
                 password.equals(savedPassword) &&
                 !savedEmail.isEmpty()) {
 
-            preferences.edit()
-                    .putBoolean("isLoggedIn", true)
-                    .apply();
+            // Save or remove remembered email
+            SharedPreferences.Editor editor = preferences.edit();
+
+            if (cbRememberMe.isChecked()) {
+                editor.putString("rememberedEmail", email);
+            } else {
+                editor.remove("rememberedEmail");
+            }
+
+            editor.putBoolean("isLoggedIn", true);
+            editor.apply();
 
             Toast.makeText(this,
                     "Login successful!",
@@ -89,6 +110,7 @@ public class LoginActivity extends AppCompatActivity {
             finish();
 
         } else {
+
             Toast.makeText(this,
                     "Invalid email or password. Please register first.",
                     Toast.LENGTH_LONG).show();

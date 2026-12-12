@@ -1,0 +1,148 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080D1B"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/settingsRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp"
+        android:background="#080D1B">
+
+        <TextView
+            android:id="@+id/settingsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚙ SYSTEM SETTINGS"
+            android:textColor="#00E5FF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/settingsSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CODEBREAKERS // CONFIGURATION"
+            android:textColor="#AAB3C5"
+            android:textSize="13sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- SOUND SETTINGS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#14243D"
+            android:padding="18dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="AUDIO SETTINGS"
+                android:textColor="#00E5FF"
+                android:textStyle="bold"
+                android:textSize="17sp"/>
+
+            <Switch
+                android:id="@+id/switchSound"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sound Effects"
+                android:textColor="#FFFFFF"
+                android:checked="true"
+                android:layout_marginTop="15dp"/>
+
+            <Switch
+                android:id="@+id/switchNotifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Notifications"
+                android:textColor="#FFFFFF"
+                android:checked="true"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- APPEARANCE SETTINGS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#14243D"
+            android:padding="18dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="APPEARANCE"
+                android:textColor="#00E5FF"
+                android:textStyle="bold"
+                android:textSize="17sp"/>
+
+            <Switch
+                android:id="@+id/switchDarkMode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dark Mode"
+                android:textColor="#FFFFFF"
+                android:checked="true"
+                android:layout_marginTop="15dp"/>
+
+        </LinearLayout>
+
+        <!-- ABOUT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#14243D"
+            android:padding="18dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="APPLICATION INFORMATION"
+                android:textColor="#00E5FF"
+                android:textStyle="bold"
+                android:textSize="17sp"/>
+
+            <Button
+                android:id="@+id/btnAbout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ABOUT CODEBREAKERS"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- RESET PROGRESS -->
+        <Button
+            android:id="@+id/btnResetProgress"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="RESET GAME PROGRESS"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#A52A45"
+            android:layout_marginTop="8dp"/>
+
+        <!-- BACK BUTTON -->
+        <Button
+            android:id="@+id/btnSettingsBack"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="← BACK TO LEARNING"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

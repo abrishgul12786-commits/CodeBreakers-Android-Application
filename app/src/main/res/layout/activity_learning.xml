@@ -1,24 +1,48 @@
-
-<ScrollView
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/learningDrawer"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#080D1B"
-    android:fillViewport="true">
+    android:background="#080D1B">
 
+    <!-- MAIN SCREEN -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="match_parent"
         android:orientation="vertical"
+        android:background="#080D1B"
         android:padding="20dp">
 
-        <TextView
+        <!-- HEADER WITH MENU ICON -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="◈ CODEBREAKERS // TRAINING"
-            android:textColor="#00E5FF"
-            android:textSize="17sp"
-            android:textStyle="bold"/>
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="◈ CODEBREAKERS // TRAINING"
+                android:textColor="#00E5FF"
+                android:textSize="17sp"
+                android:textStyle="bold"/>
+
+            <ImageButton
+                android:id="@+id/btnOpenDrawer"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@android:drawable/ic_menu_sort_by_size"
+                android:contentDescription="Open navigation drawer"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:tint="#00E5FF"
+                android:clickable="true"
+                android:focusable="true"
+                android:onClick="openLearningDrawer"/>
+        </LinearLayout>
 
         <TextView
             android:layout_width="match_parent"
@@ -27,7 +51,7 @@
             android:textColor="#FFFFFF"
             android:textSize="30sp"
             android:textStyle="bold"
-            android:layout_marginTop="28dp"/>
+            android:layout_marginTop="22dp"/>
 
         <TextView
             android:layout_width="match_parent"
@@ -44,7 +68,7 @@
             android:orientation="vertical"
             android:background="#14243D"
             android:padding="16dp"
-            android:layout_marginTop="22dp">
+            android:layout_marginTop="18dp">
 
             <TextView
                 android:layout_width="wrap_content"
@@ -57,7 +81,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="LEVEL 01  //  ROOKIE HACKER"
+                android:text="LEVEL 01 // ROOKIE HACKER"
                 android:textColor="#FFFFFF"
                 android:textSize="18sp"
                 android:textStyle="bold"
@@ -84,7 +108,6 @@
                 android:layout_marginTop="8dp"/>
         </LinearLayout>
 
-        <!-- MISSION LIST -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -92,109 +115,155 @@
             android:textColor="#00E5FF"
             android:textStyle="bold"
             android:textSize="16sp"
-            android:layout_marginTop="28dp"
-            android:layout_marginBottom="12dp"/>
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="8dp"/>
 
-        <TextView
-            android:id="@+id/lesson1"
+        <!-- TAB NAVIGATION -->
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/learningTabs"
             android:layout_width="match_parent"
-            android:layout_height="105dp"
-            android:background="#14243D"
-            android:gravity="center_vertical"
-            android:padding="16dp"
-            android:text="▶ MISSION 01&#10;PYTHON INITIATION&#10;BREACH THE FIRST GATE • +100 XP"
-            android:textColor="#00E5FF"
-            android:textSize="15sp"
-            android:textStyle="bold"
-            android:clickable="true"
-            android:focusable="true"/>
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:background="#080D1B"
+            app:tabTextColor="#AAB3C5"
+            app:tabSelectedTextColor="#00E5FF"
+            app:tabIndicatorColor="#00E5FF"
+            app:tabIndicatorHeight="3dp"
+            app:tabMode="fixed"
+            app:tabGravity="fill"/>
 
-        <TextView
-            android:id="@+id/lesson2"
+        <!-- TAB CONTENT -->
+        <FrameLayout
+            android:id="@+id/tabContainer"
             android:layout_width="match_parent"
-            android:layout_height="105dp"
-            android:layout_marginTop="12dp"
-            android:background="#14243D"
-            android:gravity="center_vertical"
-            android:padding="16dp"
-            android:text="🔒 MISSION 02&#10;VARIABLE EXTRACTION&#10;LOCKED SECURITY ZONE"
-            android:textColor="#AAB3C5"
-            android:textSize="15sp"
-            android:textStyle="bold"/>
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
-        <TextView
-            android:id="@+id/lesson3"
-            android:layout_width="match_parent"
-            android:layout_height="105dp"
-            android:layout_marginTop="12dp"
-            android:background="#14243D"
-            android:gravity="center_vertical"
-            android:padding="16dp"
-            android:text="🔒 MISSION 03&#10;OPERATOR OVERRIDE&#10;LOCKED SECURITY ZONE"
-            android:textColor="#AAB3C5"
-            android:textSize="15sp"
-            android:textStyle="bold"/>
+            <ListView
+                android:id="@+id/missionList"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:divider="#30435C"
+                android:dividerHeight="8dp"
+                android:background="#080D1B"
+                android:clipToPadding="false"
+                android:paddingBottom="8dp"/>
 
-        <TextView
-            android:id="@+id/lesson4"
-            android:layout_width="match_parent"
-            android:layout_height="105dp"
-            android:layout_marginTop="12dp"
-            android:background="#14243D"
-            android:gravity="center_vertical"
-            android:padding="16dp"
-            android:text="🔒 MISSION 04&#10;LOGIC FIREWALL&#10;LOCKED SECURITY ZONE"
-            android:textColor="#AAB3C5"
-            android:textSize="15sp"
-            android:textStyle="bold"/>
+            <!-- PROGRESS TAB -->
+            <LinearLayout
+                android:id="@+id/progressTab"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:visibility="gone"
+                android:gravity="center_vertical"
+                android:background="#080D1B">
 
-        <TextView
-            android:id="@+id/lesson5"
-            android:layout_width="match_parent"
-            android:layout_height="105dp"
-            android:layout_marginTop="12dp"
-            android:background="#14243D"
-            android:gravity="center_vertical"
-            android:padding="16dp"
-            android:text="🔒 MISSION 05&#10;LOOP INFILTRATION&#10;LOCKED SECURITY ZONE"
-            android:textColor="#AAB3C5"
-            android:textSize="15sp"
-            android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PLAYER PROGRESS"
+                    android:textColor="#42C8FF"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:gravity="center"/>
 
-        <TextView
-            android:id="@+id/lesson6"
-            android:layout_width="match_parent"
-            android:layout_height="105dp"
-            android:layout_marginTop="12dp"
-            android:background="#14243D"
-            android:gravity="center_vertical"
-            android:padding="16dp"
-            android:text="🔒 MISSION 06&#10;DATA RECOVERY&#10;LOCKED SECURITY ZONE"
-            android:textColor="#AAB3C5"
-            android:textSize="15sp"
-            android:textStyle="bold"/>
+                <TextView
+                    android:id="@+id/tvProgressXP"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="TOTAL XP: 0"
+                    android:textColor="#4DFFC3"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:layout_marginTop="30dp"/>
 
-        <TextView
-            android:id="@+id/lesson7"
-            android:layout_width="match_parent"
-            android:layout_height="105dp"
-            android:layout_marginTop="12dp"
-            android:background="#14243D"
-            android:gravity="center_vertical"
-            android:padding="16dp"
-            android:text="🔒 MISSION 07&#10;FUNCTION PROTOCOL&#10;LOCKED SECURITY ZONE"
-            android:textColor="#AAB3C5"
-            android:textSize="15sp"
-            android:textStyle="bold"/>
+                <TextView
+                    android:id="@+id/tvProgressMissions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MISSIONS COMPLETED: 0 / 7"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:gravity="center"
+                    android:layout_marginTop="20dp"/>
 
-        <!-- BACK BUTTON -->
+                <ProgressBar
+                    android:id="@+id/progressTabBar"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="12dp"
+                    android:max="100"
+                    android:progress="0"
+                    android:progressTint="#4DFFC3"
+                    android:progressBackgroundTint="#30435C"
+                    android:layout_marginTop="20dp"/>
+            </LinearLayout>
+
+            <!-- ACHIEVEMENTS TAB -->
+            <LinearLayout
+                android:id="@+id/achievementsTab"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:visibility="gone"
+                android:gravity="center"
+                android:background="#080D1B">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="YOUR ACHIEVEMENTS"
+                    android:textColor="#42C8FF"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:gravity="center"/>
+
+                <TextView
+                    android:id="@+id/tvAchievementCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0 / 7 MISSIONS COMPLETED"
+                    android:textColor="#4DFFC3"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:layout_marginTop="30dp"/>
+
+                <TextView
+                    android:id="@+id/tvAchievementMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Complete missions to unlock achievements!"
+                    android:textColor="#FFFFFF"
+                    android:textSize="15sp"
+                    android:gravity="center"
+                    android:layout_marginTop="20dp"/>
+            </LinearLayout>
+
+        </FrameLayout>
+
         <Button
             android:id="@+id/btnLearningBack"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:layout_marginTop="25dp"
-            android:layout_marginBottom="15dp"
+            android:layout_marginTop="10dp"
             android:text="← RETURN TO DASHBOARD"/>
 
     </LinearLayout>
-</ScrollView>
+
+    <!-- NAVIGATION DRAWER -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigationView"
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#14243D"
+        app:menu="@menu/drawer_menu"
+        app:itemTextColor="#FFFFFF"
+        app:itemIconTint="#00E5FF"/>
+
+</androidx.drawerlayout.widget.DrawerLayout>
